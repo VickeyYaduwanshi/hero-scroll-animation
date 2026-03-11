@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom Tailwind Utility Classes (Apni taraf se banayi gayi classes) */
+@layer utilities {
+  /* Mast 3D animations ke liye perspective effect add karta hai */
+  .perspective-1000 {
+    perspective: 1000px;
+  }
+
+  /* Element ka transformation kahan se start hoga (niche center se) */
+  .transform-origin-bottom {
+    transform-origin: bottom center;
+  }
+
+  /* Phir se wahi transformation start point (safai ke liye) */
+  .transform-origin-bottom {
+    transform-origin: bottom center;
+  }
+}
+
+/* Scrollbars ko chhupane ke liye taaki design saaf dikhe */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none; /* for IE/Edge */
+  scrollbar-width: none;    /* for Firefox */
+}
+
+/* Global Styles (Jo pura app par apply honge) */
+body {
+  background-color: #030303;
+  color: white;
+  overflow-x: hidden; /* Horizontal scroll ko rokne ke liye */
+}
+
+html {
+  scroll-behavior: smooth;
+}
